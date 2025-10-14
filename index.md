@@ -95,11 +95,34 @@ My career has taken me through some of the world's leading technology and insura
 
 ## Why Choose Me?
 
-✅ **Proven Track Record**: Successfully delivered AI projects at Fortune 500 companies
-✅ **Industry Expertise**: Deep experience in semiconductor, insurance, and automotive sectors
-✅ **End-to-End Solutions**: From conception to deployment and maintenance
-✅ **Business-Focused**: AI solutions that drive real ROI and business value
-✅ **Clear Communication**: Complex technical concepts explained simply
+<div style="background: #f6f8fa; padding: 30px; border-radius: 8px; margin: 20px 0;">
+
+<p style="margin: 10px 0; display: flex; align-items: flex-start; line-height: 1.8;">
+  <span style="color: #28a745; font-size: 20px; margin-right: 10px; flex-shrink: 0;">✅</span>
+  <span><strong>Proven Track Record:</strong> Successfully delivered AI projects at Fortune 500 companies</span>
+</p>
+
+<p style="margin: 10px 0; display: flex; align-items: flex-start; line-height: 1.8;">
+  <span style="color: #28a745; font-size: 20px; margin-right: 10px; flex-shrink: 0;">✅</span>
+  <span><strong>Industry Expertise:</strong> Deep experience in semiconductor, insurance, and automotive sectors</span>
+</p>
+
+<p style="margin: 10px 0; display: flex; align-items: flex-start; line-height: 1.8;">
+  <span style="color: #28a745; font-size: 20px; margin-right: 10px; flex-shrink: 0;">✅</span>
+  <span><strong>End-to-End Solutions:</strong> From conception to deployment and maintenance</span>
+</p>
+
+<p style="margin: 10px 0; display: flex; align-items: flex-start; line-height: 1.8;">
+  <span style="color: #28a745; font-size: 20px; margin-right: 10px; flex-shrink: 0;">✅</span>
+  <span><strong>Business-Focused:</strong> AI solutions that drive real ROI and business value</span>
+</p>
+
+<p style="margin: 10px 0; display: flex; align-items: flex-start; line-height: 1.8;">
+  <span style="color: #28a745; font-size: 20px; margin-right: 10px; flex-shrink: 0;">✅</span>
+  <span><strong>Clear Communication:</strong> Complex technical concepts explained simply</span>
+</p>
+
+</div>
 
 ---
 
