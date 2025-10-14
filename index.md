@@ -72,7 +72,7 @@ My career has taken me through some of the world's leading technology and insura
   <div style="border: 1px solid #e1e4e8; padding: 20px; border-radius: 6px; background: #f6f8fa;">
     <h3 style="color: #0366d6; margin-top: 0;">☁️ Cloud & MLOps</h3>
     <ul style="margin: 0; padding-left: 20px;">
-      <li>AWS / Azure / GCP</li>
+      <li>Azure </li>
       <li>Docker / Kubernetes</li>
       <li>CI/CD Pipelines</li>
       <li>Model Deployment</li>

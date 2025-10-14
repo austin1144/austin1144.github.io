@@ -11,6 +11,34 @@ A proven track record of delivering innovative AI and machine learning solutions
 
 ---
 
+## <img src="assets/images/logos/openlane-logo.png" alt="OPENLANE" style="height: 40px; vertical-align: middle; margin-right: 15px;"> OPENLANE
+
+**Position**: Computer Vision Engineer / ML Engineer
+**Industry**: Automotive Technology
+**Duration**: April 2020 - Present
+
+<div style="background: #f6f8fa; border-left: 4px solid #0366d6; padding: 20px; margin: 20px 0;">
+
+### Key Achievements & Responsibilities
+
+- **Vehicle Inspection AI**: Developed computer vision systems for automated vehicle condition assessment and damage detection
+- **Image Processing Pipeline**: Built scalable image processing pipelines to handle millions of vehicle images
+- **Object Detection**: Implemented state-of-the-art deep learning models for vehicle parts identification and damage classification
+- **Model Deployment**: Deployed ML models to production environments with high availability and low latency requirements
+- **Quality Assurance**: Established ML model monitoring and quality assurance frameworks
+
+### Technologies Used
+Python, PyTorch, TensorFlow, Computer Vision, Object Detection (YOLO, Faster R-CNN), OpenCV, Docker, Kubernetes, AWS/Azure
+
+### Impact
+- Automated significant percentage of vehicle inspection processes
+- Achieved high accuracy in damage detection
+- Processed millions of vehicle images annually
+
+</div>
+
+---
+
 ## <img src="assets/images/logos/tsmc-logo.png" alt="TSMC" style="height: 40px; vertical-align: middle; margin-right: 15px;"> TSMC (Taiwan Semiconductor Manufacturing Company)
 
 **Position**: AI/ML Engineer / Data Scientist
@@ -67,34 +95,6 @@ Python, R, Machine Learning, NLP, Statistical Modeling, AWS, SQL, Tableau, Predi
 
 ---
 
-## <img src="assets/images/logos/openlane-logo.png" alt="OPENLANE" style="height: 40px; vertical-align: middle; margin-right: 15px;"> OPENLANE
-
-**Position**: Computer Vision Engineer / ML Engineer
-**Industry**: Automotive Technology
-**Duration**: [Your dates here]
-
-<div style="background: #f6f8fa; border-left: 4px solid #0366d6; padding: 20px; margin: 20px 0;">
-
-### Key Achievements & Responsibilities
-
-- **Vehicle Inspection AI**: Developed computer vision systems for automated vehicle condition assessment and damage detection
-- **Image Processing Pipeline**: Built scalable image processing pipelines to handle millions of vehicle images
-- **Object Detection**: Implemented state-of-the-art deep learning models for vehicle parts identification and damage classification
-- **Model Deployment**: Deployed ML models to production environments with high availability and low latency requirements
-- **Quality Assurance**: Established ML model monitoring and quality assurance frameworks
-
-### Technologies Used
-Python, PyTorch, TensorFlow, Computer Vision, Object Detection (YOLO, Faster R-CNN), OpenCV, Docker, Kubernetes, AWS/Azure
-
-### Impact
-- Automated X% of vehicle inspection processes
-- Achieved Y% accuracy in damage detection
-- Processed Z million vehicle images annually
-
-</div>
-
----
-
 ## Skills & Expertise Summary
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin: 40px 0;">
@@ -102,12 +102,12 @@ Python, PyTorch, TensorFlow, Computer Vision, Object Detection (YOLO, Faster R-C
 <div style="border: 1px solid #e1e4e8; padding: 25px; border-radius: 8px;">
 <h3 style="color: #0366d6; margin-top: 0; border-bottom: 2px solid #0366d6; padding-bottom: 10px;">Technical Skills</h3>
 <ul>
-  <li><strong>Languages</strong>: Python, R, SQL, Scala</li>
+  <li><strong>Languages</strong>: Python, R, SQL</li>
   <li><strong>ML Frameworks</strong>: TensorFlow, PyTorch, Scikit-learn, Keras</li>
-  <li><strong>Computer Vision</strong>: OpenCV, YOLO, Faster R-CNN, Mask R-CNN</li>
-  <li><strong>NLP</strong>: NLTK, SpaCy, Transformers, BERT</li>
-  <li><strong>Big Data</strong>: Spark, Hadoop, Kafka</li>
-  <li><strong>Cloud</strong>: AWS, Azure, GCP</li>
+  <li><strong>Computer Vision</strong>: OpenCV, YOLO, CNN</li>
+  <li><strong>NLP</strong>: NLTK, Transformers, BERT</li>
+  <li><strong>Big Data</strong>: Spark</li>
+  <li><strong>Cloud</strong>: Azure</li>
 </ul>
 </div>
 
@@ -134,9 +134,8 @@ Python, PyTorch, TensorFlow, Computer Vision, Object Detection (YOLO, Faster R-C
 - Relevant coursework: Machine Learning, Deep Learning, Statistics, Data Science
 
 ### Professional Certifications
-- AWS Certified Machine Learning - Specialty (if applicable)
-- TensorFlow Developer Certificate (if applicable)
-- [Other relevant certifications]
+- Certified Machine Learning - Specialty (if applicable)
+
 
 </div>
 
