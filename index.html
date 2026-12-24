@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Austin Kuo — Senior AI / ML Engineer</title>
+<meta name="description" content="Austin Kuo — Senior AI / ML Engineer. 10+ years in data and machine learning, MSc in Artificial Intelligence (KU Leuven). Production AI for pricing, decision support, computer vision and LLM document extraction.">
+<meta name="author" content="Austin Kuo">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Austin Kuo — Senior AI / ML Engineer">
+<meta property="og:description" content="10+ years in data and ML. Production AI for pricing, decision support, computer vision and LLM document extraction.">
+<meta property="og:url" content="https://austin1144.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#152238;
+    --navy-2:#1d2d4d;
+    --navy-3:#24375c;
+    --gold:#c9a24b;
+    --gold-bright:#e2b857;
+    --cream:#f6f3ec;
+    --paper:#ffffff;
+    --ink:#1c2535;
+    --muted:#5b6678;
+    --line:#e4ded2;
+    --shadow:0 10px 30px rgba(21,34,56,.08);
+    --shadow-lg:0 20px 50px rgba(21,34,56,.14);
+    --radius:14px;
+    --maxw:1080px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4,.brand{font-family:'Poppins',sans-serif;line-height:1.2}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  .eyebrow{
+    font-family:'Poppins',sans-serif;font-weight:600;letter-spacing:.22em;
+    text-transform:uppercase;font-size:.72rem;color:var(--gold);
+    display:flex;align-items:center;gap:12px;
+  }
+  .eyebrow::after{content:"";height:1px;flex:1;max-width:60px;background:var(--gold);opacity:.5}
+  section{padding:88px 0}
+  .section-title{font-size:clamp(1.6rem,3.4vw,2.3rem);font-weight:700;color:var(--navy);margin:14px 0 10px}
+  .section-sub{color:var(--muted);max-width:620px;font-size:1.02rem}
+
+  /* ===== Nav ===== */
+  header.nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(21,34,56,.0);
+    transition:background .3s, box-shadow .3s, backdrop-filter .3s;
+  }
+  header.nav.scrolled{
+    background:rgba(21,34,56,.92);
+    backdrop-filter:blur(10px);
+    box-shadow:0 2px 20px rgba(0,0,0,.18);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:12px;color:#fff;font-weight:700;font-size:1.05rem}
+  .brand .mark{
+    width:38px;height:38px;border-radius:9px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--gold),var(--gold-bright));
+    color:var(--navy);font-weight:800;font-size:.95rem;font-family:'Poppins',sans-serif;
+    box-shadow:0 4px 14px rgba(201,162,75,.4);
+  }
+  .nav-links{display:flex;align-items:center;gap:6px}
+  .nav-links a{
+    color:#cdd6e6;font-size:.92rem;font-weight:500;padding:8px 14px;border-radius:8px;
+    transition:color .2s, background .2s;
+  }
+  .nav-links a:hover{color:#fff;background:rgba(255,255,255,.08)}
+  .nav-cv{
+    background:linear-gradient(135deg,var(--gold),var(--gold-bright))!important;
+    color:var(--navy)!important;font-weight:600;margin-left:8px;
+    box-shadow:0 4px 14px rgba(201,162,75,.35);
+  }
+  .nav-cv:hover{transform:translateY(-1px)}
+  .menu-btn{display:none;background:none;border:0;color:#fff;cursor:pointer;padding:8px}
+  .menu-btn svg{width:26px;height:26px}
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:
+      radial-gradient(900px 500px at 85% -10%, rgba(201,162,75,.18), transparent 60%),
+      radial-gradient(700px 500px at 0% 110%, rgba(36,55,92,.9), transparent 60%),
+      linear-gradient(160deg,#101b2e 0%, var(--navy) 55%, #1a2a47 100%);
+    margin-top:-68px;padding-top:68px;
+  }
+  .hero::before{ /* animated subtle grid glow */
+    content:"";position:absolute;inset:0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+    background-size:46px 46px;
+    mask-image:radial-gradient(circle at 70% 30%, #000 10%, transparent 70%);
+    -webkit-mask-image:radial-gradient(circle at 70% 30%, #000 10%, transparent 70%);
+    animation:drift 26s linear infinite;
+  }
+  @keyframes drift{from{background-position:0 0,0 0}to{background-position:46px 46px,46px 46px}}
+  .hero-inner{position:relative;display:grid;grid-template-columns:1.4fr .9fr;gap:48px;align-items:center;
+    min-height:calc(100vh - 68px);padding:60px 0}
+  .hero h1{font-size:clamp(2.4rem,6vw,4rem);font-weight:800;letter-spacing:-.5px;margin:18px 0 6px}
+  .hero .role{font-family:'Poppins',sans-serif;font-weight:600;color:var(--gold-bright);
+    font-size:clamp(1.05rem,2.4vw,1.4rem);letter-spacing:.04em}
+  .hero p.lead{color:#c3cede;font-size:1.08rem;max-width:560px;margin:22px 0 28px}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:18px;color:#9fb0c9;font-size:.92rem;margin-bottom:30px}
+  .hero .meta span{display:flex;align-items:center;gap:7px}
+  .dot-live{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pulse 2s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(74,222,128,.55)}70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:10px;
+    font-weight:600;font-size:.95rem;transition:transform .2s, box-shadow .2s, background .2s;cursor:pointer;border:0;
+  }
+  .btn svg{width:18px;height:18px}
+  .btn-primary{background:linear-gradient(135deg,var(--gold),var(--gold-bright));color:var(--navy);
+    box-shadow:0 8px 22px rgba(201,162,75,.35)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(201,162,75,.45)}
+  .btn-ghost{background:rgba(255,255,255,.07);color:#fff;border:1px solid rgba(255,255,255,.18)}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+  .hero-photo{justify-self:center;position:relative}
+  .hero-photo .ring{
+    position:absolute;inset:-14px;border-radius:50%;
+    border:2px solid rgba(201,162,75,.5);animation:spin 18s linear infinite;
+  }
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .hero-photo img{
+    width:min(300px,62vw);height:min(300px,62vw);border-radius:50%;object-fit:cover;
+    border:5px solid rgba(201,162,75,.85);box-shadow:0 20px 50px rgba(0,0,0,.4);
+  }
+  .scroll-ind{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);color:#7f8ca3;font-size:.75rem;
+    letter-spacing:.2em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:6px}
+  .scroll-ind .mouse{width:22px;height:34px;border:2px solid #56637c;border-radius:12px;position:relative}
+  .scroll-ind .mouse::after{content:"";position:absolute;top:6px;left:50%;transform:translateX(-50%);
+    width:4px;height:7px;background:var(--gold);border-radius:2px;animation:wheel 1.6s infinite}
+  @keyframes wheel{0%{opacity:0;top:6px}40%{opacity:1}80%{opacity:0;top:16px}}
+
+  /* ===== reveal ===== */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}.reveal.d4{transition-delay:.32s}
+
+  /* ===== About / stats ===== */
+  #about{background:var(--paper)}
+  .about-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:54px;align-items:center;margin-top:34px}
+  .about-grid p{color:#44506a;margin-bottom:16px;font-size:1.05rem}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .stat{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:22px;text-align:left}
+  .stat .num{font-family:'Poppins',sans-serif;font-weight:800;font-size:1.9rem;color:var(--navy);line-height:1}
+  .stat .num span{color:var(--gold)}
+  .stat .lbl{color:var(--muted);font-size:.86rem;margin-top:8px}
+
+  /* ===== Highlights ===== */
+  .hl-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:40px}
+  .hl-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:28px;
+    box-shadow:var(--shadow);transition:transform .25s, box-shadow .25s;position:relative;overflow:hidden}
+  .hl-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(var(--gold),var(--gold-bright));transform:scaleY(0);transform-origin:top;transition:transform .3s}
+  .hl-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+  .hl-card:hover::before{transform:scaleY(1)}
+  .hl-ic{width:46px;height:46px;border-radius:11px;background:rgba(201,162,75,.14);display:grid;place-items:center;margin-bottom:16px}
+  .hl-ic svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:1.8}
+  .hl-card h3{font-size:1.1rem;color:var(--navy);margin-bottom:8px}
+  .hl-card p{color:var(--muted);font-size:.94rem}
+
+  /* ===== Experience timeline ===== */
+  #experience{background:var(--paper)}
+  .timeline{margin-top:46px;position:relative;padding-left:34px}
+  .timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;
+    background:linear-gradient(var(--gold),rgba(201,162,75,.15))}
+  .job{position:relative;margin-bottom:40px}
+  .job::before{content:"";position:absolute;left:-33px;top:4px;width:20px;height:20px;border-radius:50%;
+    background:var(--paper);border:3px solid var(--gold);box-shadow:0 0 0 4px rgba(201,162,75,.12)}
+  .job .co-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 14px;margin-bottom:4px}
+  .job .co{font-family:'Poppins',sans-serif;font-weight:700;font-size:1.2rem;color:var(--navy)}
+  .job .loc{color:var(--muted);font-size:.9rem}
+  .job .span{margin-left:auto;background:var(--navy);color:#fff;font-size:.78rem;font-weight:600;
+    padding:4px 11px;border-radius:20px;white-space:nowrap}
+  .role-block{margin-top:16px;padding-left:16px;border-left:2px solid var(--line)}
+  .role-block .rh{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:baseline}
+  .role-block .rt{font-weight:700;color:var(--navy);font-family:'Poppins',sans-serif;font-size:.98rem}
+  .role-block .rd{color:var(--gold);font-weight:600;font-size:.82rem}
+  .role-block ul{list-style:none;margin:10px 0 0}
+  .role-block li{position:relative;padding-left:20px;color:#44506a;font-size:.95rem;margin-bottom:7px}
+  .role-block li::before{content:"";position:absolute;left:4px;top:10px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+  .tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .tag{background:rgba(21,34,56,.06);color:var(--navy);font-size:.78rem;font-weight:600;padding:5px 11px;border-radius:7px}
+
+  /* ===== Skills ===== */
+  .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:40px}
+  .skill-col h3{font-size:1rem;color:var(--navy);margin-bottom:18px;display:flex;align-items:center;gap:9px}
+  .skill-col h3 svg{width:18px;height:18px;stroke:var(--gold);fill:none;stroke-width:1.8}
+  .skill{margin-bottom:15px}
+  .skill .top{display:flex;justify-content:space-between;font-size:.88rem;margin-bottom:6px}
+  .skill .top b{font-weight:600;color:var(--ink)}
+  .skill .top i{font-style:normal;color:var(--muted);font-size:.8rem}
+  .bar{height:7px;background:rgba(21,34,56,.08);border-radius:6px;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;border-radius:6px;background:linear-gradient(90deg,var(--gold),var(--gold-bright));
+    transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+  .lang-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+  .lang{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 16px;min-width:150px;flex:1}
+  .lang b{display:block;color:var(--navy);font-size:.92rem;font-family:'Poppins',sans-serif}
+  .lang span{color:var(--muted);font-size:.8rem}
+
+  /* ===== Projects ===== */
+  #projects{background:var(--paper)}
+  .feat{margin-top:40px;background:linear-gradient(135deg,#17253d,#1f3357);border-radius:18px;overflow:hidden;
+    color:#fff;box-shadow:var(--shadow-lg);position:relative}
+  .feat::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;
+    background:radial-gradient(circle,rgba(201,162,75,.25),transparent 70%)}
+  .feat-in{position:relative;padding:40px;display:grid;grid-template-columns:1.5fr 1fr;gap:34px;align-items:center}
+  .feat .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(201,162,75,.16);color:var(--gold-bright);
+    font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:20px}
+  .feat h3{font-size:1.6rem;margin:16px 0 10px}
+  .feat p{color:#bcc8dc;font-size:.98rem;margin-bottom:16px}
+  .feat .tagrow .tag{background:rgba(255,255,255,.1);color:#dbe4f1}
+  .feat .cta-row{margin-top:20px}
+  .feat .btn-ghost{border-color:rgba(255,255,255,.25)}
+  .mini-pipe{display:flex;flex-direction:column;gap:10px}
+  .pipe-step{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);
+    border-radius:10px;padding:11px 14px;font-size:.84rem;color:#cdd8e8}
+  .pipe-step b{color:var(--gold-bright);font-family:'Poppins',sans-serif;font-size:.8rem;min-width:18px}
+  .proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
+  .proj{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:24px;
+    transition:transform .25s, box-shadow .25s}
+  .proj:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .proj .pco{color:var(--gold);font-weight:700;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase}
+  .proj h4{color:var(--navy);font-size:1.08rem;margin:8px 0 10px}
+  .proj p{color:var(--muted);font-size:.9rem;margin-bottom:12px}
+  .note{margin-top:18px;color:var(--muted);font-size:.84rem;font-style:italic}
+
+  /* ===== Education ===== */
+  .edu-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;margin-top:40px}
+  .edu-item,.train-item{display:flex;gap:16px;margin-bottom:20px}
+  .edu-item .yr,.train-item .yr{background:var(--navy);color:#fff;font-weight:700;font-size:.8rem;
+    padding:5px 10px;border-radius:7px;height:fit-content;font-family:'Poppins',sans-serif;white-space:nowrap}
+  .edu-item .b b,.train-item .b b{display:block;color:var(--navy);font-family:'Poppins',sans-serif;font-size:1rem}
+  .edu-item .b span,.train-item .b span{color:var(--muted);font-size:.88rem}
+  .edu-col h3,.contact h3{font-size:1.05rem;color:var(--navy);margin-bottom:20px;display:flex;align-items:center;gap:9px}
+  .edu-col h3 svg{width:18px;height:18px;stroke:var(--gold);fill:none;stroke-width:1.8}
+
+  /* ===== Contact ===== */
+  #contact{background:var(--navy);color:#fff}
+  #contact .section-title{color:#fff}
+  #contact .section-sub{color:#aebacd}
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  .cc{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);
+    padding:26px;transition:transform .25s, background .25s;display:block}
+  .cc:hover{transform:translateY(-4px);background:rgba(255,255,255,.09)}
+  .cc .ic{width:44px;height:44px;border-radius:11px;background:rgba(201,162,75,.16);display:grid;place-items:center;margin-bottom:14px}
+  .cc .ic svg{width:22px;height:22px;stroke:var(--gold-bright);fill:none;stroke-width:1.8}
+  .cc b{display:block;font-family:'Poppins',sans-serif;font-size:1rem;margin-bottom:3px}
+  .cc span{color:#9fb0c9;font-size:.9rem;word-break:break-word}
+  footer{background:var(--navy);color:#8795ab;text-align:center;padding:30px 0;border-top:1px solid rgba(255,255,255,.08);font-size:.86rem}
+  footer a{color:var(--gold-bright)}
+
+  /* ===== Responsive ===== */
+  @media(max-width:880px){
+    .hero-inner{grid-template-columns:1fr;text-align:center;min-height:auto;padding:48px 0 70px}
+    .hero .meta{justify-content:center}.cta-row{justify-content:center}
+    .hero-photo{order:-1;margin-bottom:10px}
+    .about-grid,.edu-grid,.feat-in{grid-template-columns:1fr}
+    .hl-grid,.skills-grid,.proj-grid,.contact-grid{grid-template-columns:1fr}
+    .scroll-ind{display:none}
+  }
+  @media(max-width:720px){
+    .nav-links{position:fixed;inset:68px 0 auto 0;flex-direction:column;background:rgba(21,34,56,.98);
+      padding:16px;gap:4px;display:none;box-shadow:0 20px 40px rgba(0,0,0,.3)}
+    .nav-links.open{display:flex}
+    .nav-links a{width:100%;padding:12px 16px}
+    .menu-btn{display:block}
+    header.nav{background:rgba(21,34,56,.92);backdrop-filter:blur(10px)}
+    section{padding:64px 0}
+    .job .span{margin-left:0}
+    .skills-grid{gap:34px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand"><span class="mark">AK</span> Austin Kuo</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="assets/Austin_Kuo_CV.pdf" class="nav-cv" download>Download CV</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <div class="eyebrow">Senior AI / ML Engineer</div>
+      <h1>Austin Kuo</h1>
+      <div class="role">Production AI for pricing, vision &amp; language</div>
+      <p class="lead">AI/ML engineer with 10+ years in data and machine learning and an MSc in Artificial Intelligence from KU Leuven — building and deploying production AI across European markets.</p>
+      <div class="meta">
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9fb0c9" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Oud-Heverlee, Belgium</span>
+        <span><span class="dot-live"></span> Open to senior AI/ML roles</span>
+      </div>
+      <div class="cta-row">
+        <a href="#projects" class="btn btn-primary">View my work
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="assets/Austin_Kuo_CV.pdf" class="btn btn-ghost" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download CV
+        </a>
+        <a href="https://github.com/austin1144" class="btn btn-ghost" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.3-5.26-1.28-5.26-5.72 0-1.26.45-2.3 1.2-3.1-.12-.3-.52-1.5.1-3.12 0 0 .98-.31 3.2 1.18a11 11 0 0 1 5.82 0c2.2-1.5 3.18-1.18 3.18-1.18.63 1.62.23 2.82.11 3.12.75.8 1.2 1.84 1.2 3.1 0 4.45-2.7 5.42-5.28 5.7.42.36.78 1.07.78 2.16v3.2c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="ring"></div>
+      <img src="assets/images/profile.jpg" alt="Austin Kuo">
+    </div>
+  </div>
+  <a href="#about" class="scroll-ind" aria-label="Scroll down">
+    <span>Scroll</span><span class="mouse"></span>
+  </a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="eyebrow reveal">Profile</div>
+    <h2 class="section-title reveal">From research to production AI</h2>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>I'm an AI/ML engineer with 10+ years across data and machine learning, now <strong>AI / Data / BI Product Owner at OPENLANE Europe</strong>, where I've grown from Data Scientist through Senior Data Scientist since 2020.</p>
+        <p>My work spans the <strong>full ML lifecycle</strong> — data pipelines, model development, Docker-based serving, CI/CD, automated retraining and monitoring — running on on-premises, Azure and Snowflake. In production that means vehicle pricing and decision-support models, deep-learning computer vision, and LLM-based document extraction across European markets.</p>
+        <p>I started in electronics and semiconductor research (imec, TSMC) before an MSc in Artificial Intelligence at KU Leuven moved me fully into ML. I care about systems that actually ship and keep working.</p>
+      </div>
+      <div class="stats reveal d1">
+        <div class="stat"><div class="num">10<span>+</span></div><div class="lbl">Years in data &amp; ML</div></div>
+        <div class="stat"><div class="num">2<span>×</span></div><div class="lbl">MSc — AI &amp; Electronics, KU Leuven</div></div>
+        <div class="stat"><div class="num">4<span>+</span></div><div class="lbl">Production decision models</div></div>
+        <div class="stat"><div class="num">6<span>yrs</span></div><div class="lbl">Shipping AI at OPENLANE</div></div>
+      </div>
+    </div>
+
+    <!-- Highlights -->
+    <div class="hl-grid">
+      <div class="hl-card reveal">
+        <div class="hl-ic"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="16" y2="17"/></svg></div>
+        <h3>Vision-LLM workflows</h3>
+        <p>Lead the technical design of workflows that turn vehicle and logistics documents into structured data, building on an earlier LLM Document Intelligence POC.</p>
+      </div>
+      <div class="hl-card reveal d1">
+        <div class="hl-ic"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div>
+        <h3>Decision-support &amp; pricing</h3>
+        <p>Pricing and decision-support models in production — Real Buyer Value, Bid Advisor, Seller Price Advisor and Seller Acceptance Model — plus LightGBM vehicle pricing since 2020.</p>
+      </div>
+      <div class="hl-card reveal d2">
+        <div class="hl-ic"><svg viewBox="0 0 24 24"><path d="M4 17l6-6-6-6"/><line x1="12" y1="19" x2="20" y2="19"/></svg></div>
+        <h3>End-to-end production ML</h3>
+        <p>POC to production: data pipelines, Docker serving, CI/CD, automated retraining, and drift &amp; data-quality monitoring on on-premises, Azure and Snowflake.</p>
+      </div>
+      <div class="hl-card reveal d3">
+        <div class="hl-ic"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Deep learning for vehicle images</h3>
+        <p>Computer-vision models for vehicle image analysis, deployed with Docker-based model serving using modern architectures.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="eyebrow reveal">Experience</div>
+    <h2 class="section-title reveal">Where I've shipped</h2>
+    <p class="section-sub reveal">A path from microelectronics research to leading production AI — across Belgium and Taiwan.</p>
+
+    <div class="timeline">
+      <!-- OPENLANE -->
+      <div class="job reveal">
+        <div class="co-head">
+          <span class="co">OPENLANE Europe NV</span>
+          <span class="loc">Belgium · Automotive marketplace</span>
+          <span class="span">Apr 2020 – Nov 2026</span>
+        </div>
+        <div class="role-block">
+          <div class="rh"><span class="rt">AI / Data / BI Product Owner</span><span class="rd">2026</span></div>
+          <ul>
+            <li>Lead technical design of Vision-LLM workflows that extract structured data from vehicle and logistics documents, testing feasibility for operational automation.</li>
+            <li>Take AI pricing and decision-support models to production: Real Buyer Value (RBV), Bid Advisor, Seller Price Advisor and Seller Acceptance Model.</li>
+            <li>Partner with data engineering, software and systems engineering on model integration and deployment.</li>
+          </ul>
+        </div>
+        <div class="role-block">
+          <div class="rh"><span class="rt">Senior Data Scientist</span><span class="rd">2023 – 2025</span></div>
+          <ul>
+            <li>Built and enhanced MLOps pipelines across on-premises, Azure and Snowflake with Docker and CI/CD — automated deployment, retraining and model lifecycle management.</li>
+            <li>Deployed deep-learning models for vehicle image analysis using modern computer-vision architectures and Docker-based serving.</li>
+            <li>Developed personalized recommendation solutions combining unsupervised learning, SQL and business rules to improve buyer engagement.</li>
+            <li>Built a Document Intelligence POC to test LLM capabilities for extracting information from documents.</li>
+          </ul>
+        </div>
+        <div class="role-block">
+          <div class="rh"><span class="rt">Data Scientist</span><span class="rd">Apr 2020 – 2022</span></div>
+          <ul>
+            <li>Developed, deployed and maintained LightGBM models for vehicle pricing across on-premises and Azure environments.</li>
+            <li>Built a transport prediction model on Azure end to end — business understanding, data preparation, model development and deployment.</li>
+            <li>Built Power BI monitoring of production model performance, drift and data quality.</li>
+          </ul>
+          <div class="tagrow">
+            <span class="tag">Python</span><span class="tag">LightGBM</span><span class="tag">Deep Learning</span><span class="tag">Computer Vision</span><span class="tag">Vision-LLM</span><span class="tag">MLOps</span><span class="tag">Docker</span><span class="tag">CI/CD</span><span class="tag">Azure</span><span class="tag">Snowflake</span><span class="tag">SQL</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Zurich -->
+      <div class="job reveal">
+        <div class="co-head">
+          <span class="co">Zurich Insurance</span>
+          <span class="loc">Belgium</span>
+          <span class="span">Nov 2018 – Apr 2020</span>
+        </div>
+        <div class="role-block">
+          <div class="rh"><span class="rt">Data Scientist / BI Developer</span></div>
+          <ul>
+            <li>Developed analytical models and handled complex operational data logic with T-SQL, ETL and SSIS.</li>
+            <li>Built Qlik Sense, QlikView and NPrinting reporting for business analysts.</li>
+          </ul>
+          <div class="tagrow"><span class="tag">T-SQL</span><span class="tag">ETL / SSIS</span><span class="tag">Qlik Sense</span><span class="tag">NPrinting</span></div>
+        </div>
+      </div>
+
+      <!-- TSMC -->
+      <div class="job reveal">
+        <div class="co-head">
+          <span class="co">TSMC</span>
+          <span class="loc">Taiwan · Semiconductor</span>
+          <span class="span">Sep 2015 – Aug 2017</span>
+        </div>
+        <div class="role-block">
+          <div class="rh"><span class="rt">R&amp;D Engineer</span></div>
+          <ul>
+            <li>Performed data analysis and modeling using classical machine-learning techniques in a semiconductor R&amp;D environment.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- imec -->
+      <div class="job reveal">
+        <div class="co-head">
+          <span class="co">imec</span>
+          <span class="loc">Belgium · Interuniversity Microelectronics Centre</span>
+          <span class="span">Aug 2014 – Sep 2015</span>
+        </div>
+        <div class="role-block">
+          <div class="rh"><span class="rt">Researcher</span></div>
+          <ul>
+            <li>Investigated reliability issues in 5&nbsp;nm nanowire devices using TCAD simulation.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="eyebrow reveal">Skills</div>
+    <h2 class="section-title reveal">Tools I build with</h2>
+    <div class="skills-grid">
+      <div class="skill-col reveal">
+        <h3><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg> AI &amp; Machine Learning</h3>
+        <div class="skill"><div class="top"><b>Python</b><i>Expert</i></div><div class="bar"><i data-w="95"></i></div></div>
+        <div class="skill"><div class="top"><b>LightGBM</b><i>Expert</i></div><div class="bar"><i data-w="95"></i></div></div>
+        <div class="skill"><div class="top"><b>Deep learning / Computer vision</b><i>Advanced</i></div><div class="bar"><i data-w="82"></i></div></div>
+        <div class="skill"><div class="top"><b>Generative AI / LLM</b><i>Advanced</i></div><div class="bar"><i data-w="75"></i></div></div>
+        <div class="skill"><div class="top"><b>Recommendation systems</b><i>Advanced</i></div><div class="bar"><i data-w="80"></i></div></div>
+      </div>
+      <div class="skill-col reveal d1">
+        <h3><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"/><path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></svg> Data &amp; MLOps</h3>
+        <div class="skill"><div class="top"><b>SQL / SQL Server</b><i>Expert</i></div><div class="bar"><i data-w="95"></i></div></div>
+        <div class="skill"><div class="top"><b>Docker &amp; CI/CD</b><i>Advanced</i></div><div class="bar"><i data-w="82"></i></div></div>
+        <div class="skill"><div class="top"><b>Azure &amp; Data Factory</b><i>Advanced</i></div><div class="bar"><i data-w="80"></i></div></div>
+        <div class="skill"><div class="top"><b>Snowflake</b><i>Proficient</i></div><div class="bar"><i data-w="72"></i></div></div>
+        <div class="skill"><div class="top"><b>ETL / SSIS</b><i>Advanced</i></div><div class="bar"><i data-w="80"></i></div></div>
+      </div>
+      <div class="skill-col reveal d2">
+        <h3><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><rect x="7" y="10" width="3" height="7"/><rect x="12" y="6" width="3" height="11"/><rect x="17" y="13" width="3" height="4"/></svg> Analytics &amp; BI</h3>
+        <div class="skill"><div class="top"><b>Power BI</b><i>Advanced</i></div><div class="bar"><i data-w="85"></i></div></div>
+        <div class="skill"><div class="top"><b>Qlik Sense / QlikView</b><i>Advanced</i></div><div class="bar"><i data-w="80"></i></div></div>
+        <div class="skill"><div class="top"><b>Tableau</b><i>Proficient</i></div><div class="bar"><i data-w="62"></i></div></div>
+        <div class="skill"><div class="top"><b>NPrinting</b><i>Proficient</i></div><div class="bar"><i data-w="60"></i></div></div>
+        <div class="skill"><div class="top"><b>VBA</b><i>Proficient</i></div><div class="bar"><i data-w="58"></i></div></div>
+      </div>
+    </div>
+
+    <div style="margin-top:46px" class="reveal">
+      <h3 style="font-size:1rem;color:var(--navy);margin-bottom:14px;display:flex;align-items:center;gap:9px">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg> Languages
+      </h3>
+      <div class="lang-row">
+        <div class="lang"><b>Chinese</b><span>Native / bilingual</span></div>
+        <div class="lang"><b>English</b><span>Full professional</span></div>
+        <div class="lang"><b>Dutch</b><span>Limited working</span></div>
+        <div class="lang"><b>Japanese</b><span>Elementary</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <div class="eyebrow reveal">Projects</div>
+    <h2 class="section-title reveal">Selected work</h2>
+    <p class="section-sub reveal">A public, open-source build you can explore end-to-end — plus production systems delivered at OPENLANE.</p>
+
+    <!-- Featured: RAG -->
+    <div class="feat reveal">
+      <div class="feat-in">
+        <div>
+          <span class="badge">● Open source · Live demo</span>
+          <h3>RAG Knowledge Base</h3>
+          <p>A retrieval-augmented knowledge base built from scratch: hybrid retrieval (dense vectors + BM25 fused with Reciprocal Rank Fusion) over a single-file SQLite store, with local CPU embeddings that need no API key, an abstention gate that says "I don't know" when a query is out of domain, and a CI quality gate guarding retrieval quality.</p>
+          <div class="tagrow">
+            <span class="tag">Python</span><span class="tag">Hybrid retrieval</span><span class="tag">RRF</span><span class="tag">SQLite / FTS5</span><span class="tag">Embeddings</span><span class="tag">Streamlit</span><span class="tag">CI</span>
+          </div>
+          <div class="cta-row">
+            <a href="https://austin1144.github.io/rag-learning/" class="btn btn-primary" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg> Live demo
+            </a>
+            <a href="https://github.com/austin1144/rag-learning" class="btn btn-ghost" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.3-5.26-1.28-5.26-5.72 0-1.26.45-2.3 1.2-3.1-.12-.3-.52-1.5.1-3.12 0 0 .98-.31 3.2 1.18a11 11 0 0 1 5.82 0c2.2-1.5 3.18-1.18 3.18-1.18.63 1.62.23 2.82.11 3.12.75.8 1.2 1.84 1.2 3.1 0 4.45-2.7 5.42-5.28 5.7.42.36.78 1.07.78 2.16v3.2c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg> Source
+            </a>
+          </div>
+        </div>
+        <div class="mini-pipe">
+          <div class="pipe-step"><b>1</b> Parse &amp; chunk documents</div>
+          <div class="pipe-step"><b>2</b> Embed locally (no API key)</div>
+          <div class="pipe-step"><b>3</b> Dense + BM25 retrieval</div>
+          <div class="pipe-step"><b>4</b> Fuse with RRF</div>
+          <div class="pipe-step"><b>5</b> Answer — or abstain</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Production work -->
+    <div class="proj-grid">
+      <div class="proj reveal">
+        <div class="pco">OPENLANE</div>
+        <h4>Vision-LLM document extraction</h4>
+        <p>Workflows that turn vehicle and logistics documents into structured data, from an LLM Document Intelligence POC toward operational automation.</p>
+        <div class="tagrow"><span class="tag">LLM</span><span class="tag">OCR</span><span class="tag">Automation</span></div>
+      </div>
+      <div class="proj reveal d1">
+        <div class="pco">OPENLANE</div>
+        <h4>Pricing &amp; decision-support models</h4>
+        <p>Real Buyer Value, Bid Advisor, Seller Price Advisor and Seller Acceptance Model in production, plus LightGBM vehicle pricing across on-prem and Azure.</p>
+        <div class="tagrow"><span class="tag">LightGBM</span><span class="tag">Azure</span><span class="tag">Pricing</span></div>
+      </div>
+      <div class="proj reveal d2">
+        <div class="pco">OPENLANE</div>
+        <h4>Vehicle image analysis</h4>
+        <p>Deep-learning computer-vision models for vehicle images, served with Docker-based model serving using modern CV architectures.</p>
+        <div class="tagrow"><span class="tag">Deep Learning</span><span class="tag">Computer Vision</span><span class="tag">Docker</span></div>
+      </div>
+      <div class="proj reveal">
+        <div class="pco">OPENLANE</div>
+        <h4>Recommendation &amp; engagement</h4>
+        <p>Personalized recommendation solutions combining unsupervised learning, SQL and business rules to improve buyer engagement.</p>
+        <div class="tagrow"><span class="tag">Unsupervised</span><span class="tag">SQL</span><span class="tag">Recsys</span></div>
+      </div>
+      <div class="proj reveal d1">
+        <div class="pco">OPENLANE</div>
+        <h4>Transport prediction &amp; monitoring</h4>
+        <p>An end-to-end transport prediction model on Azure, with Power BI monitoring of model performance, drift and data quality.</p>
+        <div class="tagrow"><span class="tag">Azure</span><span class="tag">Power BI</span><span class="tag">Monitoring</span></div>
+      </div>
+      <div class="proj reveal d2">
+        <div class="pco">imec · TSMC</div>
+        <h4>Microelectronics research</h4>
+        <p>Classical ML modeling in semiconductor R&amp;D at TSMC, and reliability analysis of 5&nbsp;nm nanowire devices via TCAD simulation at imec.</p>
+        <div class="tagrow"><span class="tag">Classical ML</span><span class="tag">TCAD</span><span class="tag">Reliability</span></div>
+      </div>
+    </div>
+    <p class="note reveal">Production systems are described at a high level — detailed metrics and internals are proprietary to OPENLANE.</p>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" style="background:var(--cream)">
+  <div class="wrap">
+    <div class="eyebrow reveal">Education &amp; Training</div>
+    <h2 class="section-title reveal">Foundations</h2>
+    <div class="edu-grid">
+      <div class="edu-col reveal">
+        <h3><svg viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.5 3 6 3s6-2 6-3v-5"/></svg> Education</h3>
+        <div class="edu-item"><span class="yr">2018</span><div class="b"><b>MSc, Artificial Intelligence</b><span>KU Leuven University, Belgium</span></div></div>
+        <div class="edu-item"><span class="yr">2015</span><div class="b"><b>MSc, Electronics Engineering</b><span>KU Leuven University, Belgium</span></div></div>
+        <div class="edu-item"><span class="yr">2012</span><div class="b"><b>BSc, Interdisciplinary Science</b><span>National Chiao Tung University, Taiwan</span></div></div>
+      </div>
+      <div class="edu-col reveal d1">
+        <h3><svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4 2 7L12 17l-6.5 5 2-7L2 9h7z"/></svg> Training</h3>
+        <div class="train-item"><span class="yr">2026</span><div class="b"><b>Snowflake Complete Masterclass</b></div></div>
+        <div class="train-item"><span class="yr">2024</span><div class="b"><b>Next-Level Python</b></div></div>
+        <div class="train-item"><span class="yr">2021</span><div class="b"><b>Azure Fundamentals</b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap contact">
+    <div class="eyebrow reveal">Contact</div>
+    <h2 class="section-title reveal">Let's talk</h2>
+    <p class="section-sub reveal">Open to senior AI / ML engineering roles and interesting problems. The quickest way to reach me is email or LinkedIn.</p>
+    <div class="contact-grid">
+      <a class="cc reveal" href="mailto:austin.ee01@gmail.com">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg></div>
+        <b>Email</b><span>austin.ee01@gmail.com</span>
+      </a>
+      <a class="cc reveal d1" href="https://www.linkedin.com/in/austin--kuo" target="_blank" rel="noopener">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+        <b>LinkedIn</b><span>in/austin--kuo</span>
+      </a>
+      <a class="cc reveal d2" href="https://github.com/austin1144" target="_blank" rel="noopener">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></div>
+        <b>GitHub</b><span>github.com/austin1144</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>© <span id="yr"></span> Austin Kuo · Senior AI / ML Engineer · Oud-Heverlee, Belgium</p>
+    <p style="margin-top:6px">Built as a static site · <a href="https://github.com/austin1144/austin1144.github.io" target="_blank" rel="noopener">source on GitHub</a></p>
+  </div>
+</footer>
+
+<script>
+  // year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // nav scrolled state
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+  // mobile menu
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // reveal on scroll + skill bars
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting){
+        e.target.classList.add('in');
+        e.target.querySelectorAll('.bar i[data-w]').forEach(bar => { bar.style.width = bar.dataset.w + '%'; });
+        io.unobserve(e.target);
+      }
+    });
+  }, {threshold:0.15});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  // skill bars live inside skill-col.reveal, but ensure any standalone bars fill too
+  const barsIO = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting){ e.target.style.width = e.target.dataset.w + '%'; barsIO.unobserve(e.target);} });
+  }, {threshold:0.4});
+  document.querySelectorAll('.bar i[data-w]').forEach(b => barsIO.observe(b));
+</script>
+</body>
+</html>
